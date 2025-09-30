@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>💎 Surebets Interativo 💎</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <h1>💎 Surebets Interativo 💎</h1>
+
+    <label for="filtro-liga">Filtrar por Liga:</label>
+    <select id="filtro-liga">
+        <option value="all">Todas</option>
+        <option value="soccer_brazil_campeonato">Brasil</option>
+        <option value="soccer_epl">Inglaterra</option>
+        <option value="soccer_spain_la_liga">Espanha</option>
+        <option value="soccer_italy_serie_a">Itália</option>
+        <option value="soccer_germany_bundesliga">Alemanha</option>
+        <option value="soccer_france_ligue_one">França</option>
+    </select>
+
+    <div id="surebets"></div>
+
+    <canvas id="profitChart" width="400" height="100"></canvas>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

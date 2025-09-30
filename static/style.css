@@ -1,0 +1,83 @@
+/* style.css */
+
+/* Reset básico */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+/* Título principal */
+h1 {
+    text-align: center;
+    color: #1a73e8;
+    margin-bottom: 30px;
+}
+
+/* Filtro de liga */
+label {
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+select#filtro-liga {
+    padding: 5px 10px;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+/* Cards de surebets */
+.surebet-card {
+    background-color: #fff;
+    border: 2px solid #1a73e8;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Título de cada card */
+.surebet-card h3 {
+    margin-top: 0;
+    color: #1a73e8;
+}
+
+/* Lista dentro do card */
+.surebet-card ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.surebet-card li {
+    padding: 5px 0;
+}
+
+/* Links dos sites de aposta */
+.surebet-card a {
+    color: #e91e63;
+    text-decoration: none;
+    margin-left: 5px;
+}
+
+.surebet-card a:hover {
+    text-decoration: underline;
+}
+
+/* Mensagem de alerta */
+p {
+    text-align: center;
+    font-weight: bold;
+    color: #ff5722;
+}
+
+/* Canvas do gráfico */
+canvas#profitChart {
+    display: block;
+    max-width: 800px;
+    margin: 30px auto;
+    background-color: #fff;
+    border: 2px solid #1a73e8;
+    border-radius: 10px;
+    padding: 10px;
+}
